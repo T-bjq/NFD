@@ -1,0 +1,26 @@
+📄 Dataset Description
+
+This dataset is provided in Excel format (.xlsx). Each row represents one RSS waveform sample.
+
+🔹 Data Structure
+
+Each row corresponds to one RSS signal sample
+
+Each column represents a signal value at a specific time step
+
+The first column contains the label of the sample
+
+🔹 Column Definition
+Column Index	Description
+Column 1	Class label
+Column 2 ~ 301	RSS time-series waveform data
+🔹 Label Definition
+
+The label in the first column represents different scenarios:
+
+Label	Abbreviation	Description
+1	SI	Single Individual (No Fire)
+2	MI	Multiple Individuals (No Fire)
+6	WF	Fire Only
+7	SF	Single Individual with Fire
+8	MF	Multiple Individuals with Fire
